@@ -10,22 +10,29 @@
 
 </div>
 
-### `$ ls ~/projects`
+### `$ ls ~/projects --public`
 
-| project | what it is | stack |
-| --- | --- | --- |
-| **valspark**&nbsp;🔒 | VAL: the shop console for tire stores. Web console, employee phone app, and API | TypeScript |
-| **evrcad-insurance**&nbsp;🔒 | CMS-compliant ops platform for Medicare insurance agencies: agent performance, clients, book of business | TypeScript |
-| **6861636bllm**&nbsp;🔒 | Autonomous multi-agent LLM system for authorized security testing | Go |
-| **tgf** | Platform for original browser-based first-person games; first title: *Iron Horizon* | Next.js · Three.js |
-| **quantum**&nbsp;🔒 | Zero-dependency quantum computing playground: simulator + classic algorithms | TypeScript |
+<p align="center">
+  <a href="https://github.com/dmoney25632/pqe"><img src="./assets/projects/pqe.svg" width="49%" alt="pqe"/></a>
+  <a href="https://github.com/dmoney25632/mcpaudit"><img src="./assets/projects/mcpaudit.svg" width="49%" alt="mcpaudit"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/dmoney25632/whatsrunning"><img src="./assets/projects/whatsrunning.svg" width="49%" alt="whatsrunning"/></a>
+  <a href="https://github.com/dmoney25632/tgf"><img src="./assets/projects/tgf.svg" width="49%" alt="tgf"/></a>
+</p>
 
-<sub>🔒 = private repo · more at <a href="https://daytonr.vercel.app">daytonr.vercel.app</a></sub>
+### `$ ls ~/vault`
+
+<p align="center">
+  <img src="./assets/projects/vault.svg" width="100%" alt="private projects: valspark, evrcad-insurance, and one classified repo"/>
+</p>
+
+<p align="center"><sub>more at <a href="https://daytonr.vercel.app">daytonr.vercel.app</a></sub></p>
 
 ### `$ cat stack.txt`
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,python,supabase,postgres,vercel,tailwind&theme=dark" alt="stack"/>
+  <img src="https://skillicons.dev/icons?i=ts,go,python,react,nextjs,nodejs,threejs,supabase,postgres,vercel,tailwind&theme=dark" alt="stack"/>
 </p>
 
 ### `$ git log --graph`

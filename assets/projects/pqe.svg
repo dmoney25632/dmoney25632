@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="170" viewBox="0 0 420 170" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"><style>.cur{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}</style>
+<rect x=".5" y=".5" width="419" height="169" rx="10" fill="#0d1117" stroke="#30363d"/>
+<path d="M.5 10.5a10 10 0 0 1 10-10h399a10 10 0 0 1 10 10v18H.5z" fill="#161b22"/><line x1="0" y1="28.5" x2="420" y2="28.5" stroke="#30363d"/>
+<circle cx="16" cy="14.5" r="4.5" fill="#ff5f57"/><circle cx="31" cy="14.5" r="4.5" fill="#febc2e"/><circle cx="46" cy="14.5" r="4.5" fill="#28c840"/>
+<text x="406" y="19" text-anchor="end" font-size="10.5" fill="#39d353">● PUBLIC</text>
+<text x="18" y="56" font-size="17" font-weight="700" fill="#e6edf3"><tspan fill="#39d353">❯ </tspan>pqe</text>
+<text x="18" y="74" font-size="11" fill="#ffa657">post-quantum crypto</text>
+<text x="18" y="96" font-size="11.5" fill="#8b949e">Find the cryptography quantum computers will</text><text x="18" y="111" font-size="11.5" fill="#8b949e">break, and fix it. Site checker, MCP server,</text><text x="18" y="126" font-size="11.5" fill="#8b949e">code scanner (SARIF + CBOM).</text>
+<line x1="18" y1="144" x2="402" y2="144" stroke="#30363d" stroke-dasharray="2 3"/>
+<circle cx="23" cy="158" r="4.5" fill="#3178c6"/><text x="33" y="162" font-size="11" fill="#e6edf3">TypeScript</text>
+<text x="402" y="162" text-anchor="end" font-size="11" fill="#8b949e">★ 0  ⑂ 0  · pushed 4d ago</text>
+<text x="402" y="74" text-anchor="end" font-size="11" fill="#39d353">postqc.dev ↗</text>
+</svg>
