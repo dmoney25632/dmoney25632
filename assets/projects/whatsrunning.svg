@@ -8,6 +8,6 @@
 <text x="18" y="96" font-size="11.5" fill="#8b949e">See what every device on your home network is</text><text x="18" y="111" font-size="11.5" fill="#8b949e">talking to, from your laptop. No router changes,</text><text x="18" y="126" font-size="11.5" fill="#8b949e">metadata only. macOS · Linux · Windows.</text>
 <line x1="18" y1="144" x2="402" y2="144" stroke="#30363d" stroke-dasharray="2 3"/>
 <circle cx="23" cy="158" r="4.5" fill="#3572A5"/><text x="33" y="162" font-size="11" fill="#e6edf3">Python</text>
-<text x="402" y="162" text-anchor="end" font-size="11" fill="#8b949e">★ 0  ⑂ 0  · pushed 4d ago</text>
+<text x="402" y="162" text-anchor="end" font-size="11" fill="#8b949e">★ 0  ⑂ 0  · pushed 5d ago</text>
 <text x="402" y="74" text-anchor="end" font-size="11" fill="#39d353">npm package ↗</text>
 </svg>
